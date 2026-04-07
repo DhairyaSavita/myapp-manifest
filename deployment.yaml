@@ -14,6 +14,6 @@ spec:
     spec:
       containers:
         - name: myapp
-          image: savitadhairya/myapp:latest
+          image: dhairyasavita/myapp:954d744e1428c322837f7480412074bfa48e8a9d
           ports:
             - containerPort: 3000
